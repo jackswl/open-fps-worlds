@@ -1,0 +1,96 @@
+{
+  "cast/red_player.phy": {
+    "path": "FStop/FStop/deferred/models/player/red_player.phy",
+    "sha256": "1d17c588acfd131118b55bdf7eeb1fb4fb95e8a97e2b22e0fe1c6f9cd0042b58",
+    "sourceSha256": "b4186796918c95e7b41d41b3b72b179b8037b51263ae7c67f49dd914c37c2b2d"
+  },
+  "cast/blue_player.phy": {
+    "path": "FStop/FStop/deferred/models/player/blue_player.phy",
+    "sha256": "e365fd5343f33c1ad6e2eb43ec403cc8634c56e3e13e625dc9ba2a297a6bc535",
+    "sourceSha256": "0b122dc341c96ee907389a1abd428bb2f46df22f7ef3c2dfa99c232f4ec506cf"
+  },
+  "body/hard1.wav": {
+    "path": "FStop/FStop/core/sound/physics/body/body_medium_impact_hard1.wav",
+    "sha256": "559f38da4f96a23e90e5a0f44b4822c82f99a02787e27f33c67a2161404dc9ea"
+  },
+  "body/hard2.wav": {
+    "path": "FStop/FStop/core/sound/physics/body/body_medium_impact_hard2.wav",
+    "sha256": "b4032efbbaf2290b10c08d52c7fa3f1802088b4ddca873a3e3df911646f1c3ee"
+  },
+  "body/hard3.wav": {
+    "path": "FStop/FStop/core/sound/physics/body/body_medium_impact_hard3.wav",
+    "sha256": "eee0ebf29c3e427a60ea87f34fbd4b60877374ae5dc5df0e2b526f554fb98b78"
+  },
+  "body/hard4.wav": {
+    "path": "FStop/FStop/core/sound/physics/body/body_medium_impact_hard4.wav",
+    "sha256": "219e6abf7d843238b293bd950e48109de2b9500248525004ed0fe7c352c405b8"
+  },
+  "body/hard5.wav": {
+    "path": "FStop/FStop/core/sound/physics/body/body_medium_impact_hard5.wav",
+    "sha256": "e74d524eb0e01587e4f002549854cf9362becacbc514e55edeffa7898e99121d"
+  },
+  "body/hard6.wav": {
+    "path": "FStop/FStop/core/sound/physics/body/body_medium_impact_hard6.wav",
+    "sha256": "60e166ad1ecd764abc5b65ea965be0184085924a15d2a903878da4d88a8ab02d"
+  },
+  "body/soft1.wav": {
+    "path": "FStop/FStop/core/sound/physics/body/body_medium_impact_soft1.wav",
+    "sha256": "6964d1905bd2590be0b874db7eef5a8f1f0d46dd91c031a601fd12dd1d2dd3db"
+  },
+  "body/soft2.wav": {
+    "path": "FStop/FStop/core/sound/physics/body/body_medium_impact_soft2.wav",
+    "sha256": "6c2366bd6e3a7642e137930a7e2cb08763febc6683c76ab3d9cbaa9375bd1639"
+  },
+  "body/soft3.wav": {
+    "path": "FStop/FStop/core/sound/physics/body/body_medium_impact_soft3.wav",
+    "sha256": "447f7a389fadb7c23ec93678d4aaa2bdbcf024adcdb43677506b1626c4864dd5"
+  },
+  "body/soft4.wav": {
+    "path": "FStop/FStop/core/sound/physics/body/body_medium_impact_soft4.wav",
+    "sha256": "324345e4fde82bf3d80305d38bef85c052a16909ad9816b533414d0208a16078"
+  },
+  "body/soft5.wav": {
+    "path": "FStop/FStop/core/sound/physics/body/body_medium_impact_soft5.wav",
+    "sha256": "e3ab0531574b81f13e97de504f2d02f326064382c27fc57cc0caa8dd759aad8b"
+  },
+  "body/soft6.wav": {
+    "path": "FStop/FStop/core/sound/physics/body/body_medium_impact_soft6.wav",
+    "sha256": "dc948b887b80b2207e4ca3558ae6b47240e943ed3e51a2d8b1ad5a616cc77f71"
+  },
+  "body/soft7.wav": {
+    "path": "FStop/FStop/core/sound/physics/body/body_medium_impact_soft7.wav",
+    "sha256": "2bf90e01b14eb120aeb9f06da46c7e08dc4407b892d2d54fd7209d882b0f63fb"
+  },
+  "cast/w_pist_deagle.phy": {
+    "path": "FStop/FStop/deferred/models/weapons/w_pist_deagle.phy",
+    "sha256": "d761a7d1436597bb8d554c5ad12baaf71aed1017e86e850a55b5045849918882"
+  },
+  "cast/w_smg_mp5.phy": {
+    "path": "FStop/FStop/deferred/models/weapons/w_smg_mp5.phy",
+    "sha256": "c1c7aac747a4139eb8c2b461d4617fcdb5f30e28aebb6bedb13c45a5ec77e1de"
+  },
+  "body/metal_hard1.wav": {
+    "path": "FStop/FStop/core/sound/physics/metal/weapon_impact_hard1.wav",
+    "sha256": "a1f49c6ff2882a57518dcb6cd74dc66749be3518126416f7d44cf68fc3876341"
+  },
+  "body/metal_hard2.wav": {
+    "path": "FStop/FStop/core/sound/physics/metal/weapon_impact_hard2.wav",
+    "sha256": "6e159bcde5b586a5aeafbe87bcdcca4bbc2db3eb7f075a878a8433f044893854"
+  },
+  "body/metal_hard3.wav": {
+    "path": "FStop/FStop/core/sound/physics/metal/weapon_impact_hard3.wav",
+    "sha256": "9b56d6ec2f923f3c54b14e845b00fd7f7315b1ed3fd26336d30f6d9adc0fff63"
+  },
+  "body/metal_soft1.wav": {
+    "path": "FStop/FStop/core/sound/physics/metal/weapon_impact_soft1.wav",
+    "sha256": "0db4c2ab747c05f46280ee0b6c07fc94af97507324e5cef835e13ee9d378bf8e"
+  },
+  "body/metal_soft2.wav": {
+    "path": "FStop/FStop/core/sound/physics/metal/weapon_impact_soft2.wav",
+    "sha256": "ef1cc5b5f032406cfa0a0d399f15b450ce24e01e029cd59d8e2e39e470f32d88"
+  },
+  "body/metal_soft3.wav": {
+    "path": "FStop/FStop/core/sound/physics/metal/weapon_impact_soft3.wav",
+    "sha256": "86f4b27de00d1d240f6b7a924e2efa629595c8ca66755a8183dfd04ad7a89c59"
+  }
+}

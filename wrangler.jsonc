@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "koenji",
+  "main": "server/worker.mjs",
+  "compatibility_date": "2026-01-15",
+  "build": {
+    "command": "node --experimental-strip-types scripts/prepare-edge.mjs",
+    "watch_dir": ["src", "server"]
+  },
+  "alias": {"#station-engine": "./server/edge-engine.mjs"},
+  "assets": {"directory": "./dist", "run_worker_first": ["/rooms"]},
+  "durable_objects": {"bindings": [{"name": "STATION", "class_name": "Station"}]},
+  "migrations": [{"tag": "v1", "new_sqlite_classes": ["Station"]}]
+}

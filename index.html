@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kōenji · Team Deathmatch</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='9' fill='%23ff763b'/%3E%3Cpath fill='%23181615' d='M8 10h10v11l10-11h12L27 24l14 14H28L18 27v11H8z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./src/game.css">
+</head><body data-mode="loading">
+<canvas id="scene" tabindex="0" aria-label="Kōenji Station"></canvas>
+<div id="game">
+  <div id="hurt"></div>
+  <div id="score"><b class="blue" id="blue">00</b><span id="clock">03:00</span><b class="red" id="red">00</b><small id="teamMode"></small></div>
+  <div id="feed"></div><div id="target"></div><div id="hit"></div><div id="notice"></div>
+  <div id="allies"></div>
+  <button id="capture" hidden>Click to take control</button>
+  <div id="health"><b>+</b> <span id="hp">100</span><div><i id="life"></i></div></div>
+  <div id="stock"><div id="held"></div><span id="count">30</span> <small>/ <span id="reserve">90</span></small></div>
+  <div id="action"></div><div id="board" role="region" aria-label="Match scoreboard" hidden></div>
+</div>
+<main>
+  <header><div class="station"><b>JC</b>07</div><div>高円寺駅<small>TOKYO</small></div></header>
+  <section>
+    <div id="subtitle">中央線 &nbsp; &nbsp; CHŪŌ LINE</div>
+    <h1 id="heading">KŌENJI</h1>
+    <div class="rule"></div>
+    <div id="format">2 vs 2 &nbsp; / &nbsp; Team Deathmatch</div>
+    <p id="detail">First to 12 &nbsp; · &nbsp; 3 minutes &nbsp; · &nbsp; Play with bots</p>
+    <div id="load"><span id="status">Preparing station</span><div><i id="loadbar"></i></div><button hidden id="retry" onclick="location.reload()">Reload</button></div>
+    <div id="buttons"><button id="play" disabled><span>Play match</span>
+      <svg width="25" height="18" viewBox="0 0 25 18" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M0 9h23m-8-8 8 8-8 8"/></svg>
+    </button><button id="online"><span>5v5</span> Multiplayer</button><button id="explore">Explore station</button><button id="secondary" hidden>Quit match</button></div>
+  </section>
+  <aside>
+    <button id="guide" aria-expanded="false">Controls <strong>+</strong></button>
+    <button id="audio">Sound on</button>
+    <label>Mouse <input id="sens" type="range" min="30" max="210" value="100" aria-label="Mouse sensitivity"><output id="value">1.00</output></label>
+  </aside>
+  <div id="help" hidden>
+    <h2>Controls</h2><button id="close" aria-label="Close controls">×</button>
+    <dl><dt>Move</dt><dd>W A S D</dd><dt>Look</dt><dd>Mouse</dd><dt>Fire</dt><dd>Left click</dd><dt>Rifle / Pistol / Knife</dt><dd>1 / 2 / 3</dd><dt>Previous slot</dt><dd>Q</dd><dt>Reload</dt><dd>R</dd><dt>Jump</dt><dd>Space</dd><dt>Crouch</dt><dd>Ctrl / C</dd><dt>Walk</dt><dd>Shift</dd><dt>Scoreboard</dt><dd>Tap or hold Tab</dd><dt>Mute</dt><dd>M</dd><dt>Pause</dt><dd>Esc</dd></dl>
+  </div>
+</main>
+<dialog id="rooms" aria-labelledby="roomtitle">
+  <div class="roomtop"><div><small>高円寺駅 &nbsp; / &nbsp; 5 V 5</small><h2 id="roomtitle">Multiplayer</h2></div>
+    <button id="back" aria-label="Back to main menu">×</button></div>
+  <div id="browser">
+    <div class="roomgrid">
+      <div class="finder">
+        <div class="subhead">Public rooms <span id="openCount"></span></div>
+        <div id="list"></div>
+        <form id="join">
+          <input id="code" placeholder="Room code" maxlength="6" aria-label="Room code" autocomplete="off" required>
+          <button class="outline">Join</button>
+        </form>
+      </div>
+      <div class="setup">
+        <label for="nickname">Player name</label>
+        <input id="nickname" maxlength="16" placeholder="Guest" autocomplete="off">
+        <label for="rules">Match rules</label>
+        <select id="rules"><option value="respawn">Respawn · First to 12</option><option value="elimination">Elimination · One life</option></select>
+        <label class="check"><input type="checkbox" id="listed" checked> List room publicly</label>
+        <button class="solid" id="create">Create room <span>→</span></button>
+      </div>
+    </div>
+  </div>
+  <div id="waiting" hidden>
+    <div class="roomline"><div><small id="visibility"></small><b id="roomcode"></b></div>
+      <button class="outline" id="copy">Copy invite link</button></div>
+    <div class="teams">
+      <div><h3 class="blue">Blue</h3><ol id="blueTeam"></ol></div>
+      <div><h3 class="red">Red</h3><ol id="redTeam"></ol></div>
+    </div>
+    <div class="roomline"><div><b id="waitingCount"></b><div id="ruleText"></div></div>
+      <button class="outline" id="leave">Leave room</button></div>
+  </div>
+  <div id="connection" role="status"></div>
+</dialog>
+<script type="module" src="./src/main.ts"></script>
+</body></html>

@@ -1,0 +1,33 @@
+{
+  "name": "koenji",
+  "private": true,
+  "version": "1.0.0",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "start": "node --experimental-strip-types serve.mjs",
+    "test": "node --experimental-strip-types --test tests/*.test.mjs",
+    "edge": "wrangler dev --local --ip 127.0.0.1 --port 8787",
+    "edge:check": "wrangler deploy --dry-run --outdir .cache/worker"
+  },
+  "dependencies": {
+    "ammojs3": "0.0.11",
+    "gputex": "^0.16.0",
+    "ktx-parse": "1.1.0",
+    "three": "0.187.0",
+    "ws": "^8.23.2"
+  },
+  "devDependencies": {
+    "@types/three": "0.187.0",
+    "playwright-core": "1.65.2",
+    "three-mesh-bvh": "^0.10.1",
+    "typescript": "5.9.3",
+    "vite": "8.4.1",
+    "wrangler": "^4.172.1"
+  },
+  "imports": {
+    "#station-engine": "./src/station-engine.ts"
+  }
+}
