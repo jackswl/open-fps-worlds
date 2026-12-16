@@ -1,4 +1,6 @@
-# Open FPS World
+# Open FPS Worlds
+
+**World** · Kōenji Station, Tokyo
 
 Inspired by [Tokyo Platform](https://github.com/norio/tokyo-platform) and the [open-source CS:GO files](https://github.com/SwagSoftware/Kisak-Strike).
 

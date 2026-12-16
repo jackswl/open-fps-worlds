@@ -4,8 +4,9 @@ main{display:flex;flex-direction:column;justify-content:center;align-items:flex-
 header{position:absolute;top:6.2vh;display:flex;align-items:center;gap:.92rem;font-size:1.15rem;letter-spacing:.16em;font-weight:600}
 .station{border:.26rem solid var(--accent);border-radius:.6rem;width:3.05rem;height:3.05rem;font-size:1.33rem;display:grid;place-content:center;text-align:center;letter-spacing:-.02em;line-height:1;font-weight:750}
 .station b{font-size:.77rem;line-height:1.09;letter-spacing:.04em}header small{display:block;font-size:.69rem;letter-spacing:.17em;margin-top:.12rem}
-section{margin-top:2vh}#subtitle{font-size:.85rem;color:#ffcaa0;font-weight:600;letter-spacing:.22em}
-h1{font-family:Impact,"Helvetica Neue",Arial,sans-serif;font-size:min(10.8vw,17vh);font-weight:900;margin:1.1rem 0 0 -.04em;line-height:.98;letter-spacing:.002em;transform:scaleX(.94);transform-origin:left center}
+section{margin-top:2vh}#subtitle{text-transform:uppercase;font-size:.85rem;color:#ffcaa0;font-weight:600;letter-spacing:.22em}
+h1{text-transform:uppercase;font-family:Impact,"Helvetica Neue",Arial,sans-serif;font-size:min(10.8vw,17vh);font-weight:900;margin:1.1rem 0 0 -.04em;line-height:.98;letter-spacing:.002em;transform:scaleX(.94);transform-origin:left center}
+body:is([data-mode=loading],[data-mode=menu],[data-mode=failed]) h1{font-size:min(6.9vw,12vh);letter-spacing:.005em;white-space:nowrap}
 .rule{height:.36rem;width:3.4rem;background:var(--accent);margin:2.25rem 0 1.5rem}#format{text-transform:uppercase;font-size:1.08rem;letter-spacing:.07em;font-weight:750}p{margin:.6rem 0 2rem;color:#e0ddd7;font-weight:450}
 #buttons{display:none;align-items:center;gap:1.65rem}.ready #buttons{display:flex}.ready #load,[data-mode=failed] #buttons{display:none}[data-mode=failed] #load{display:block}
 #play,#retry{background:var(--accent);color:#151517;display:flex;justify-content:space-between;align-items:center;gap:3.5rem;padding:1.25rem 1.55rem;text-transform:uppercase;letter-spacing:.05em;font-weight:800;font-size:1.12rem;min-width:17rem;border-radius:2px}#play:hover,#retry:hover{background:#ffa064}#retry{margin-top:1rem}#retry[hidden]{display:none}#secondary{font-weight:600}

@@ -1,4 +1,4 @@
-# Kōenji multiplayer
+# Open FPS Worlds multiplayer
 
 Choose **5v5 Multiplayer** on the main menu. The same lobby works on a local Node server or on a Cloudflare Worker. It shows rooms connected to that server. The local server binds to this Mac by default. Sharing a loopback link with another computer will send that person to their own machine.
 
@@ -21,7 +21,7 @@ Tap **Tab** to keep the scoreboard open and tap again to close it. Holding Tab s
 
 The rank beside each name is the current place on that team. The board sorts by kills, then assists, then fewer deaths, then seat number. The status column shows who is alive, respawning, eliminated, reconnecting or gone. Online signal bars use round-trip time measured by the room every three seconds. Local matches label the human player and bots.
 
-The design follows the supplied Sudden Attack scoreboard image and [Nexon’s interface guide](https://guide.sa.nexon.com/guide/31). Kōenji uses match status and live player counts in place of clan names and rounds won. Following [Nexon’s assist rules](https://sa.nexon.com/news/update/view.aspx?n4ArticleSN=389), the teammate who contributed the most damage before a kill gets one assist. Kōenji awards ties to the first contributor. In Respawn, a helper who dies loses pending credit. In Elimination, earlier contributions still count after death.
+The design follows the supplied Sudden Attack scoreboard image and [Nexon’s interface guide](https://guide.sa.nexon.com/guide/31). Open FPS Worlds uses match status and live player counts in place of clan names and rounds won. Following [Nexon’s assist rules](https://sa.nexon.com/news/update/view.aspx?n4ArticleSN=389), the teammate who contributed the most damage before a kill gets one assist. Kōenji awards ties to the first contributor. In Respawn, a helper who dies loses pending credit. In Elimination, earlier contributions still count after death.
 
 ## Running locally
 

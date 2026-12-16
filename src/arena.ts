@@ -15,6 +15,7 @@ const obstacles=structure()
 
 type Mode='loading'|'menu'|'play'|'pause'|'end'
 const el=(id:string)=>document.getElementById(id)!
+const gameTitle=el('heading').textContent!
 const put=(id:string,msg:string|number)=>{
   const node=el(id),s=String(msg)
   if(node.textContent!==s)node.textContent=s
@@ -149,12 +150,13 @@ export class Arena {
     if(this.match.party)this.rooms.stop()
     this.mode=mode
     document.body.dataset.mode=mode
+    this.canvas.ariaLabel=gameTitle+' · Kōenji Station'
     el('help').hidden=true;el('guide').setAttribute('aria-expanded','false')
     el('secondary').hidden=mode==='menu'
     el('explore').hidden=mode!=='menu'
     const [a,b]=this.match.scores
     const result=this.match.winner<0?'DRAW':this.match.winner===this.me.team?'VICTORY':'DEFEAT'
-    put('heading',mode==='end'?result:mode==='pause'?'PAUSED':'KŌENJI')
+    put('heading',mode==='end'?result:mode==='pause'?'PAUSED':gameTitle)
     put('format',mode==='menu'?'2 vs 2   /   Team Deathmatch':'Blue   '+two(a)+'  –  '+two(b)+'   Red')
     const me=this.me
     put('detail',mode==='menu'?'First to '+goal+'   ·   3 minutes   ·   Play with bots':
@@ -180,7 +182,7 @@ export class Arena {
       this.match=new Match(obstacles,Math.random,explore)
       this.windows.reset(this.match.glass)
       document.body.dataset.explore=String(explore)
-      this.canvas.ariaLabel='Kōenji Station'
+      this.canvas.ariaLabel=gameTitle+' · Kōenji Station'
       this.capturePose(true)
       this.input=control()
       this.input.yaw=this.me.yaw
@@ -355,7 +357,7 @@ export class Arena {
     this.board.render(this.match,this.me,clock(this.match.time))
     if(this.match.exploring){
       const stance=p.y>0?'Airborne':p.ducked?'Crouched':p.walking?'Walking':'Standing'
-      this.canvas.ariaLabel=area(p)+' · '+stance
+      this.canvas.ariaLabel=document.title+' · '+area(p)+' · '+stance
     }
   }
   private capturePose(all=false){

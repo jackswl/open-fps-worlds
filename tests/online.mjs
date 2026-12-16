@@ -70,6 +70,7 @@ try{
   await page.waitForFunction(()=>document.querySelector('#waitingCount').textContent==='9 / 10 ready')
   await shot('lobby')
   assert.equal(await page.textContent('#roomtitle'),'Waiting room')
+  assert.match(await page.textContent('.roomtop small'),/Kōenji/)
   assert.equal(await page.locator('.teams .vacant').count(),1)
   await populate(code,1)
   await mode('play')

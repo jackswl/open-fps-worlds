@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "koenji",
+  "name": "open-fps-worlds",
   "main": "server/worker.mjs",
   "compatibility_date": "2026-01-15",
   "build": {

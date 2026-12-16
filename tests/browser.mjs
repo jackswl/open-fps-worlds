@@ -20,7 +20,12 @@ try{
   await page.waitForTimeout(400)
   await shot('menu')
   assert.equal((await data())[0],'menu')
-  assert.equal(await page.title(),'Kōenji · Team Deathmatch')
+  const checkTitle=async()=>{
+    assert.equal(await page.title(),'Open FPS Worlds · Kōenji')
+    assert.equal(await page.textContent('#heading'),'Open FPS Worlds')
+    assert.match(await page.textContent('#subtitle'),/World\s+\/\s+Kōenji/)
+  }
+  await checkTitle()
   assert.equal(await page.textContent('header small'),'TOKYO')
   if(process.argv.includes('--station')){
     await page.click('#explore')
@@ -64,6 +69,7 @@ try{
     await mode('pause')
     await page.click('#secondary')
     await mode('menu')
+    await checkTitle()
     console.log('Explore, boarding, resume, main menu passed')
   }
   await page.click('#play')

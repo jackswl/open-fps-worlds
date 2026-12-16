@@ -7,10 +7,10 @@ const input=(id:string)=>el(id) as HTMLInputElement
 const modal=el('rooms') as HTMLDialogElement
 const capacity=teamSize*2
 function read(key:string){
-  try{return localStorage.getItem('koenji.'+key)}catch{return null}
+  try{return localStorage.getItem('open-fps-worlds.'+key)??localStorage.getItem('koenji.'+key)}catch{return null}
 }
 function save(key:string,value:string){
-  try{localStorage.setItem('koenji.'+key,value)}catch{}
+  try{localStorage.setItem('open-fps-worlds.'+key,value)}catch{}
 }
 const rules=(respawn:boolean)=>respawn?'Respawn · First to 12':'Elimination · One life'
 function status(text:string,warn=false){
